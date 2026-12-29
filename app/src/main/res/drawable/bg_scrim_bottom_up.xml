@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Zangetsu — Bottom-up art overlay scrim
+  Migrated 1:1 from AppColors.scrim in lib/core/theme/app_colors.dart
+  Copyright (C) 2026 Krishna Vishwakarma (https://github.com/Spyou), GPL-3.0.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="90"
+        android:startColor="@color/zangetsu_scrim_start"
+        android:centerColor="#540B0B0F"
+        android:centerY="0.325"
+        android:endColor="@color/zangetsu_scrim_end"
+        android:type="linear" />
+</shape>
