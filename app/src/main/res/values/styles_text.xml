@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Zangetsu
+  Copyright (C) 2026 Krishna Vishwakarma (https://github.com/Spyou)
+  Licensed under GPL-3.0. See LICENSE and NOTICE.md.
+
+  XML TextAppearance equivalents migrated 1:1 from: lib/core/theme/app_text.dart
+  Source repo: https://github.com/animemovie781-cloud/Zangetsu.git
+  Source commit: 05e4d466feaeaca80f1d2865228585c256d6f1b2
+-->
+<resources>
+    <style name="ZangetsuText" parent="" />
+
+    <style name="ZangetsuText.LargeTitle">
+        <item name="android:textSize">32sp</item>
+        <item name="android:lineSpacingMultiplier">1.1</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.0156</item>
+        <item name="android:textColor">@color/zangetsu_text_primary</item>
+    </style>
+
+    <style name="ZangetsuText.Title">
+        <item name="android:textSize">22sp</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+        <item name="android:fontWeight">600</item>
+        <item name="android:letterSpacing">-0.0136</item>
+        <item name="android:textColor">@color/zangetsu_text_primary</item>
+    </style>
+
+    <style name="ZangetsuText.Headline">
+        <item name="android:textSize">17sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+        <item name="android:fontWeight">600</item>
+        <item name="android:textColor">@color/zangetsu_text_primary</item>
+    </style>
+
+    <style name="ZangetsuText.HomeShelfTitle" parent="ZangetsuText.Headline">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:letterSpacing">-0.0222</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="ZangetsuText.BarTitle" parent="ZangetsuText.Headline">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontWeight">700</item>
+    </style>
+
+    <style name="ZangetsuText.Body">
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:textColor">@color/zangetsu_text_secondary</item>
+    </style>
+
+    <style name="ZangetsuText.Caption">
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:fontWeight">500</item>
+        <item name="android:textColor">@color/zangetsu_text_tertiary</item>
+    </style>
+
+    <style name="ZangetsuText.Button">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontWeight">600</item>
+        <item name="android:letterSpacing">-0.0125</item>
+    </style>
+
+    <style name="ZangetsuText.Overline">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:letterSpacing">0.0667</item>
+        <item name="android:textColor">@color/zangetsu_text_secondary</item>
+    </style>
+</resources>

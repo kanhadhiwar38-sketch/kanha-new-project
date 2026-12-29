@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Zangetsu
+  Copyright (C) 2026 Krishna Vishwakarma (https://github.com/Spyou)
+  Licensed under GPL-3.0. See LICENSE and NOTICE.md.
+
+  AMOLED & accent preset XML colors migrated 1:1 from: lib/core/theme/theme_controller.dart
+  Source repo: https://github.com/animemovie781-cloud/Zangetsu.git
+  Source commit: 05e4d466feaeaca80f1d2865228585c256d6f1b2
+-->
+<resources>
+    <!-- AMOLED pure-black surfaces -->
+    <color name="zangetsu_amoled_bg">#FF000000</color>
+    <color name="zangetsu_amoled_surface">#FF0D0D11</color>
+    <color name="zangetsu_amoled_surface2">#FF17171C</color>
+
+    <!-- Accent presets (Coral reuses @color/zangetsu_default_accent) -->
+    <color name="zangetsu_preset_coral">#FFFF4D57</color>
+    <color name="zangetsu_preset_blue">#FF4D8DFF</color>
+    <color name="zangetsu_preset_violet">#FF9B6DFF</color>
+    <color name="zangetsu_preset_emerald">#FF32D583</color>
+    <color name="zangetsu_preset_amber">#FFFFB020</color>
+    <color name="zangetsu_preset_rose">#FFFF5FA2</color>
+    <color name="zangetsu_preset_cyan">#FF3DD6D0</color>
+    <color name="zangetsu_preset_crimson">#FFF04438</color>
+</resources>

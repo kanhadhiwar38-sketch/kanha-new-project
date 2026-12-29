@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Zangetsu
+  Copyright (C) 2026 Krishna Vishwakarma (https://github.com/Spyou)
+  Licensed under GPL-3.0. See LICENSE and NOTICE.md.
+
+  Migrated 1:1 from: lib/core/theme/app_colors.dart
+  Source repo: https://github.com/animemovie781-cloud/Zangetsu.git
+  Source commit: 05e4d466feaeaca80f1d2865228585c256d6f1b2
+-->
+<resources>
+    <!-- Default near-black surfaces -->
+    <color name="zangetsu_default_bg">#FF0B0B0F</color>
+    <color name="zangetsu_default_surface">#FF16161C</color>
+    <color name="zangetsu_default_surface2">#FF20212A</color>
+    <!-- lerp(#0B0B0F, #16161C, 0.5) -->
+    <color name="zangetsu_settings_card">#FF111116</color>
+
+    <!-- Text hierarchy -->
+    <color name="zangetsu_text_primary">#FFFFFFFF</color>
+    <color name="zangetsu_text_secondary">#FFA7A7B2</color>
+    <color name="zangetsu_text_tertiary">#FF6E6E78</color>
+    <color name="zangetsu_hairline">#14FFFFFF</color>
+
+    <!-- Signature coral-red accent & 15% soft tint -->
+    <color name="zangetsu_default_accent">#FFFF4D57</color>
+    <color name="zangetsu_accent_soft">#26FF4D57</color>
+
+    <!-- Art overlay scrim -->
+    <color name="zangetsu_scrim_start">#F20B0B0F</color>
+    <color name="zangetsu_scrim_end">#000B0B0F</color>
+    <!-- black, 50% -->
+    <color name="zangetsu_network_banner_scrim">#80000000</color>
+
+    <!-- Standard -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

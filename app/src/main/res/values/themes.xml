@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Zangetsu
+  Copyright (C) 2026 Krishna Vishwakarma (https://github.com/Spyou)
+  Licensed under GPL-3.0. See LICENSE and NOTICE.md.
+
+  XML Window Theme migrated from lib/core/theme/app_theme.dart &
+  android/app/src/main/res/values-night/styles.xml.
+-->
+<resources>
+    <style name="Theme.Zangetsu" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/zangetsu_default_bg</item>
+        <item name="android:colorBackground">@color/zangetsu_default_bg</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Preserved alias for existing AndroidManifest.xml reference -->
+    <style name="Theme.MyApplication" parent="Theme.Zangetsu" />
+</resources>
