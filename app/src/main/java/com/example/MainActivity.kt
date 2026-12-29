@@ -77,7 +77,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             ProvideAppLocale {
                 ZangetsuTheme {
-                    ZangetsuApp()
+                    ZangetsuRootApp()
                 }
             }
         }
@@ -112,7 +112,7 @@ private sealed interface BootState {
 }
 
 @Composable
-private fun ZangetsuApp() {
+private fun ZangetsuRootApp() {
     val context = LocalContext.current
     var boot by remember { mutableStateOf<BootState>(BootState.Loading) }
 
