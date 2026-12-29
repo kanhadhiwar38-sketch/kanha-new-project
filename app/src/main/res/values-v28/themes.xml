@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Zangetsu — API 28+ display cutout support matching upstream android/app/src/main/res/values-night/styles.xml
+  Copyright (C) 2026 Krishna Vishwakarma (https://github.com/Spyou), GPL-3.0.
+-->
+<resources>
+    <style name="Theme.Zangetsu" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/zangetsu_default_bg</item>
+        <item name="android:colorBackground">@color/zangetsu_default_bg</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
