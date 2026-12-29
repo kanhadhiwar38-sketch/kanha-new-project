@@ -1,0 +1,6 @@
+{
+  "name": "Zangetsu",
+  "description": "Native Android migration of Zangetsu for anime, movies, series, manga, and light novels with Liquid Glass UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

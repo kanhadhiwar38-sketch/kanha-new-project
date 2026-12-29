@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Plain http is allowed, as in other media apps: LAN / BDIX file servers and
+    some provider streams are only served over http, and the native player
+    (HttpURLConnection) refuses them otherwise. The base configuration also
+    supplements trusted public roots for old TVs.
+
+    Copied from: android/app/src/main/res/xml/network_security_config.xml
+    Source repo: https://github.com/animemovie781-cloud/Zangetsu.git
+    Source commit: 05e4d466feaeaca80f1d2865228585c256d6f1b2
+-->
+<network-security-config>
+    <!-- Supplement outdated TV CA stores without accepting arbitrary certificates. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/trusted_roots" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
